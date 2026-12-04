@@ -875,3 +875,335 @@
 	min-height: 68px;
 	padding: 16px 20px;
 }
+
+/* ------------------------------------------------------------------
+ * Pixreel Pro promotions (settings banner, Pro tab, product editor).
+ * ------------------------------------------------------------------ */
+.pixreel-admin-page .pixreel-save-row[hidden] {
+	display: none;
+}
+
+.pixreel-admin-page .pixreel-pro-banner {
+	position: relative;
+	display: grid;
+	grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+	gap: 28px;
+	align-items: center;
+	margin: 16px 0 0;
+	padding: 28px 32px;
+	border-radius: 16px;
+	background: linear-gradient(120deg, #1E1B2E 0%, #2E1F5E 60%, #4C2A9A 100%);
+	color: #fff;
+	overflow: hidden;
+	box-shadow: 0 1px 2px rgba(16, 24, 40, .06);
+}
+
+.pixreel-admin-page .pixreel-pro-banner-badge {
+	display: inline-block;
+	margin-bottom: 12px;
+	padding: 5px 10px;
+	border-radius: 999px;
+	background: rgba(196, 181, 253, .16);
+	border: 1px solid rgba(196, 181, 253, .35);
+	color: #C4B5FD;
+	font-size: 10px;
+	font-weight: 800;
+	letter-spacing: 1.1px;
+	line-height: 1;
+}
+
+.pixreel-admin-page .pixreel-pro-banner h2 {
+	margin: 0 0 8px;
+	padding: 0;
+	color: #fff;
+	font-size: 22px;
+	line-height: 1.25;
+	font-weight: 700;
+}
+
+.pixreel-admin-page .pixreel-pro-banner p {
+	margin: 0 0 18px;
+	color: rgba(255, 255, 255, .8);
+	font-size: 13px;
+	line-height: 1.65;
+}
+
+.pixreel-admin-page .pixreel-pro-cta {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	min-height: 42px;
+	padding: 0 20px;
+	border-radius: 10px;
+	background: #fff;
+	color: var(--pixreel-primary);
+	font-size: 13px;
+	font-weight: 700;
+	text-decoration: none;
+	box-shadow: 0 2px 6px rgba(16, 24, 40, .18);
+	transition: background .18s ease, color .18s ease;
+}
+
+.pixreel-admin-page .pixreel-pro-cta:hover,
+.pixreel-admin-page .pixreel-pro-cta:focus {
+	background: var(--pixreel-purple-200);
+	color: var(--pixreel-primary-hover);
+}
+
+.pixreel-admin-page .pixreel-pro-cta .dashicons {
+	width: 16px;
+	height: 16px;
+	font-size: 16px;
+	line-height: 16px;
+}
+
+.pixreel-admin-page .pixreel-pro-banner-features {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	display: grid;
+	gap: 10px;
+}
+
+.pixreel-admin-page .pixreel-pro-banner-features li {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin: 0;
+	padding: 9px 12px;
+	border-radius: 10px;
+	background: rgba(255, 255, 255, .07);
+	border: 1px solid rgba(255, 255, 255, .1);
+	color: rgba(255, 255, 255, .92);
+	font-size: 12.5px;
+	line-height: 1.4;
+}
+
+.pixreel-admin-page .pixreel-pro-banner-features .dashicons {
+	flex: 0 0 18px;
+	width: 18px;
+	height: 18px;
+	font-size: 18px;
+	color: #C4B5FD;
+}
+
+.pixreel-admin-page .pixreel-tab-pro .dashicons {
+	color: #F59E0B;
+}
+
+.pixreel-admin-page .pixreel-pro-intro {
+	padding: 4px 2px 18px;
+}
+
+.pixreel-admin-page .pixreel-pro-intro .pixreel-pro-banner-badge {
+	background: var(--pixreel-purple-50);
+	border-color: #DDD6FE;
+	color: var(--pixreel-primary);
+}
+
+.pixreel-admin-page .pixreel-pro-intro h2 {
+	margin: 0 0 8px;
+	padding: 0;
+	font-size: 22px;
+	line-height: 1.25;
+	color: var(--pixreel-text);
+}
+
+.pixreel-admin-page .pixreel-pro-intro p {
+	margin: 0;
+	max-width: 640px;
+	font-size: 13px;
+	line-height: 1.65;
+	color: var(--pixreel-text-secondary);
+}
+
+.pixreel-admin-page .pixreel-pro-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 16px;
+}
+
+.pixreel-admin-page .pixreel-pro-feature {
+	background: #fff;
+	border: 1px solid var(--pixreel-border);
+	border-radius: 14px;
+	padding: 20px 22px;
+	box-shadow: 0 1px 2px rgba(16, 24, 40, .04);
+}
+
+.pixreel-admin-page .pixreel-pro-feature:last-child:nth-child(odd) {
+	grid-column: 1 / -1;
+}
+
+.pixreel-admin-page .pixreel-pro-feature h3 {
+	margin: 14px 0 8px;
+	font-size: 14px;
+	line-height: 1.35;
+	color: var(--pixreel-text);
+}
+
+.pixreel-admin-page .pixreel-pro-feature p {
+	margin: 0;
+	font-size: 12.5px;
+	line-height: 1.65;
+	color: var(--pixreel-text-secondary);
+}
+
+.pixreel-admin-page .pixreel-pro-feature ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.pixreel-admin-page .pixreel-pro-feature li {
+	position: relative;
+	margin: 0 0 5px;
+	padding-left: 18px;
+	font-size: 12.5px;
+	line-height: 1.55;
+	color: var(--pixreel-text-secondary);
+}
+
+.pixreel-admin-page .pixreel-pro-feature li::before {
+	content: "";
+	position: absolute;
+	left: 2px;
+	top: 7px;
+	width: 6px;
+	height: 6px;
+	border-radius: 50%;
+	background: var(--pixreel-accent);
+}
+
+.pixreel-admin-page .pixreel-pro-footer {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 20px;
+	margin-top: 20px;
+	padding: 24px 28px;
+	border-radius: 16px;
+	background: linear-gradient(120deg, #1E1B2E 0%, #2E1F5E 60%, #4C2A9A 100%);
+	color: #fff;
+}
+
+.pixreel-admin-page .pixreel-pro-footer h3 {
+	margin: 0 0 4px;
+	font-size: 17px;
+	line-height: 1.3;
+	color: #fff;
+}
+
+.pixreel-admin-page .pixreel-pro-footer p {
+	margin: 0;
+	font-size: 13px;
+	line-height: 1.55;
+	color: rgba(255, 255, 255, .8);
+}
+
+.pixreel-admin-page .pixreel-pro-footer .pixreel-pro-cta {
+	flex: 0 0 auto;
+}
+
+@media (max-width: 960px) {
+	.pixreel-admin-page .pixreel-pro-banner {
+		grid-template-columns: 1fr;
+		gap: 20px;
+	}
+}
+
+@media (max-width: 782px) {
+	.pixreel-admin-page .pixreel-pro-banner {
+		padding: 22px 20px;
+	}
+
+	.pixreel-admin-page .pixreel-pro-banner h2,
+	.pixreel-admin-page .pixreel-pro-intro h2 {
+		font-size: 19px;
+	}
+
+	.pixreel-admin-page .pixreel-pro-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.pixreel-admin-page .pixreel-pro-footer {
+		flex-direction: column;
+		align-items: flex-start;
+		padding: 22px 20px;
+	}
+}
+
+@media (max-width: 480px) {
+	.pixreel-admin-page .pixreel-pro-cta {
+		width: 100%;
+		justify-content: center;
+	}
+}
+
+/* Product editor promo (compact, outside the video list and actions). */
+.pixreel-metabox .pixreel-pro-promo {
+	margin-top: 14px;
+	padding: 12px;
+	border: 1px solid #E4D8FF;
+	border-radius: 10px;
+	background: linear-gradient(135deg, #FBF9FF 0%, #F3F0FF 100%);
+}
+
+.pixreel-metabox .pixreel-pro-promo strong {
+	display: block;
+	margin-bottom: 4px;
+	font-size: 12px;
+	line-height: 1.4;
+	color: #5B21B6;
+}
+
+.pixreel-metabox .pixreel-pro-promo p {
+	margin: 0 0 10px;
+	font-size: 12px;
+	line-height: 1.5;
+	color: #50575E;
+}
+
+.pixreel-metabox .pixreel-pro-promo .pixreel-pro-promo-link {
+	display: inline-block;
+	padding: 6px 12px;
+	border-radius: 7px;
+	background: #6D28D9;
+	color: #fff;
+	font-size: 12px;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.pixreel-metabox .pixreel-pro-promo .pixreel-pro-promo-link:hover,
+.pixreel-metabox .pixreel-pro-promo .pixreel-pro-promo-link:focus {
+	background: #5B21B6;
+	color: #fff;
+}
+
+/* Pro tab footer: primary CTA plus documentation link. */
+.pixreel-admin-page .pixreel-pro-footer-actions {
+	flex: 0 0 auto;
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	flex-wrap: wrap;
+}
+
+.pixreel-admin-page .pixreel-pro-doc-link {
+	color: #DDD6FE;
+	font-size: 13px;
+	font-weight: 600;
+	text-decoration: underline;
+}
+
+.pixreel-admin-page .pixreel-pro-doc-link:hover,
+.pixreel-admin-page .pixreel-pro-doc-link:focus {
+	color: #fff;
+}
+
+@media (max-width: 480px) {
+	.pixreel-admin-page .pixreel-pro-footer-actions {
+		width: 100%;
+	}
+}

@@ -149,6 +149,12 @@ class PVG_Admin
 				</button>
 			</div>
 
+			<div class="pixreel-pro-promo">
+				<strong><?php esc_html_e('Need Different Galleries for Each Variation?', 'pixreel-product-video-gallery'); ?></strong>
+				<p><?php esc_html_e('With Pixreel Pro, you can assign images and videos to individual product variations and automatically update the gallery when customers select a variation.', 'pixreel-product-video-gallery'); ?></p>
+				<a class="pixreel-pro-promo-link" href="<?php echo esc_url(PVG_Helpers::PIXREEL_PRO_URL); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e('Explore Pixreel Pro', 'pixreel-product-video-gallery'); ?></a>
+			</div>
+
 			<script type="text/html" id="tmpl-pixreel-row">
 				<?php
 				$this->render_row(

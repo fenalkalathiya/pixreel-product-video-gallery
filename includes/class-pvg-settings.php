@@ -167,10 +167,7 @@ class PVG_Settings
 					<div class="pixreel-version-badge"><?php esc_html_e('FREE', 'pixreel-product-video-gallery'); ?> <?php echo esc_html(PIXREEL_VERSION); ?></div>
 				</header>
 
-				<div class="pixreel-pro-note">
-					<span class="dashicons dashicons-star-filled"></span>
-					<span><?php esc_html_e('More advanced features, including automatic gallery replacement and additional video playback controls, are available in Pixreel Pro.', 'pixreel-product-video-gallery'); ?></span>
-				</div>
+				<?php $this->render_pro_banner(); ?>
 
 				<div class="pixreel-settings-layout">
 					<aside class="pixreel-sidebar" aria-label="<?php esc_attr_e('Settings sections', 'pixreel-product-video-gallery'); ?>">
@@ -180,6 +177,7 @@ class PVG_Settings
 							<button type="button" class="pixreel-tab" data-tab="colors" role="tab" aria-selected="false"><span class="dashicons dashicons-art"></span><span><?php esc_html_e('Colors', 'pixreel-product-video-gallery'); ?></span></button>
 							<button type="button" class="pixreel-tab" data-tab="dimensions" role="tab" aria-selected="false"><span class="dashicons dashicons-fullscreen-alt"></span><span><?php esc_html_e('Dimensions', 'pixreel-product-video-gallery'); ?></span></button>
 							<button type="button" class="pixreel-tab" data-tab="media" role="tab" aria-selected="false"><span class="dashicons dashicons-format-video"></span><span><?php esc_html_e('Media', 'pixreel-product-video-gallery'); ?></span></button>
+							<button type="button" class="pixreel-tab pixreel-tab-pro" data-tab="pro" role="tab" aria-selected="false"><span class="dashicons dashicons-star-filled"></span><span><?php esc_html_e('Pixreel Pro', 'pixreel-product-video-gallery'); ?></span></button>
 						</nav>
 					</aside>
 
@@ -257,6 +255,8 @@ class PVG_Settings
 								</div>
 							</section>
 
+							<?php $this->render_pro_panel(); ?>
+
 							<div class="pixreel-save-row"><button type="submit" class="pixreel-button pixreel-button-save"><?php esc_html_e('Save Settings', 'pixreel-product-video-gallery'); ?></button></div>
 						</form>
 					</main>
@@ -264,5 +264,133 @@ class PVG_Settings
 			</div>
 		</div>
 <?php
+	}
+
+	/**
+	 * Render the promotional Pro banner at the top of the settings page.
+	 */
+	private function render_pro_banner()
+	{
+		$features = array(
+			array('images-alt2', __('Variation-specific image and video galleries', 'pixreel-product-video-gallery')),
+			array('controls-play', __('Advanced video playback controls', 'pixreel-product-video-gallery')),
+			array('update', __('Automatic WooCommerce gallery replacement', 'pixreel-product-video-gallery')),
+			array('admin-customizer', __('More gallery customization options', 'pixreel-product-video-gallery')),
+			array('visibility', __('Improved product presentation', 'pixreel-product-video-gallery')),
+		);
+?>
+		<section class="pixreel-pro-banner" aria-labelledby="pixreel-pro-banner-title">
+			<div class="pixreel-pro-banner-copy">
+				<span class="pixreel-pro-banner-badge"><?php esc_html_e('PIXREEL PRO', 'pixreel-product-video-gallery'); ?></span>
+				<h2 id="pixreel-pro-banner-title"><?php esc_html_e('Take Your Product Gallery Further with Pixreel Pro', 'pixreel-product-video-gallery'); ?></h2>
+				<p><?php esc_html_e('Unlock variation-specific product galleries, advanced video controls, automatic gallery replacement, and more customization options.', 'pixreel-product-video-gallery'); ?></p>
+				<a class="pixreel-pro-cta" href="<?php echo esc_url(PVG_Helpers::PIXREEL_PRO_URL); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e('Explore Pixreel Pro', 'pixreel-product-video-gallery'); ?><span class="dashicons dashicons-external" aria-hidden="true"></span></a>
+			</div>
+			<ul class="pixreel-pro-banner-features">
+				<?php foreach ($features as $feature) : ?>
+					<li><span class="dashicons dashicons-<?php echo esc_attr($feature[0]); ?>" aria-hidden="true"></span><span><?php echo esc_html($feature[1]); ?></span></li>
+				<?php endforeach; ?>
+			</ul>
+		</section>
+	<?php
+	}
+
+	/**
+	 * Render the Pixreel Pro feature overview panel.
+	 */
+	private function render_pro_panel()
+	{
+		$sections = array(
+			array(
+				'images-alt2',
+				__('Variation-Specific Galleries', 'pixreel-product-video-gallery'),
+				__('Assign different images and videos to individual WooCommerce product variations. The gallery updates when a shopper selects a variation and returns to the parent gallery when appropriate.', 'pixreel-product-video-gallery'),
+			),
+			array(
+				'controls-play',
+				__('Advanced Video Controls', 'pixreel-product-video-gallery'),
+				array(
+					__('Autoplay', 'pixreel-product-video-gallery'),
+					__('Mute', 'pixreel-product-video-gallery'),
+					__('Loop', 'pixreel-product-video-gallery'),
+					__('Native MP4 controls', 'pixreel-product-video-gallery'),
+					__('Customizable play button appearance', 'pixreel-product-video-gallery'),
+				),
+			),
+			array(
+				'slides',
+				__('Better Gallery Experience', 'pixreel-product-video-gallery'),
+				array(
+					__('Thumbnail navigation', 'pixreel-product-video-gallery'),
+					__('Pagination dots', 'pixreel-product-video-gallery'),
+					__('Lightbox', 'pixreel-product-video-gallery'),
+					__('Keyboard navigation', 'pixreel-product-video-gallery'),
+				),
+			),
+			array(
+				'admin-appearance',
+				__('Gallery Appearance', 'pixreel-product-video-gallery'),
+				array(
+					__('Gallery colors', 'pixreel-product-video-gallery'),
+					__('Gallery height', 'pixreel-product-video-gallery'),
+					__('Thumbnail size', 'pixreel-product-video-gallery'),
+					__('Thumbnail spacing', 'pixreel-product-video-gallery'),
+					__('Corner radius', 'pixreel-product-video-gallery'),
+				),
+			),
+			array(
+				'update',
+				__('Automatic WooCommerce Gallery Replacement', 'pixreel-product-video-gallery'),
+				__('Pro supports automatic replacement for supported classic WooCommerce gallery hooks and WooCommerce product gallery blocks.', 'pixreel-product-video-gallery'),
+			),
+			array(
+				'format-video',
+				__('YouTube and MP4 Videos', 'pixreel-product-video-gallery'),
+				__('Add YouTube videos and self-hosted MP4 videos from the WordPress Media Library.', 'pixreel-product-video-gallery'),
+			),
+			array(
+				'shortcode',
+				__('Manual Gallery Placement', 'pixreel-product-video-gallery'),
+				__('Pro supports the [pixreel_product_gallery] shortcode. You can disable automatic gallery replacement whenever you prefer manual placement.', 'pixreel-product-video-gallery'),
+			),
+		);
+?>
+		<section class="pixreel-panel pixreel-pro-panel" data-panel="pro" role="tabpanel" hidden>
+			<div class="pixreel-pro-intro">
+				<span class="pixreel-pro-banner-badge"><?php esc_html_e('PIXREEL PRO', 'pixreel-product-video-gallery'); ?></span>
+				<h2><?php esc_html_e('Everything you need for a premium product gallery', 'pixreel-product-video-gallery'); ?></h2>
+				<p><?php esc_html_e('Pixreel Pro builds on the free gallery with variation-specific media, richer video controls, and automatic WooCommerce gallery replacement.', 'pixreel-product-video-gallery'); ?></p>
+			</div>
+
+			<div class="pixreel-pro-grid">
+				<?php foreach ($sections as $section) : ?>
+					<div class="pixreel-pro-feature">
+						<span class="pixreel-icon-box"><span class="dashicons dashicons-<?php echo esc_attr($section[0]); ?>" aria-hidden="true"></span></span>
+						<h3><?php echo esc_html($section[1]); ?></h3>
+						<?php if (is_array($section[2])) : ?>
+							<ul>
+								<?php foreach ($section[2] as $item) : ?>
+									<li><?php echo esc_html($item); ?></li>
+								<?php endforeach; ?>
+							</ul>
+						<?php else : ?>
+							<p><?php echo esc_html($section[2]); ?></p>
+						<?php endif; ?>
+					</div>
+				<?php endforeach; ?>
+			</div>
+
+			<div class="pixreel-pro-footer">
+				<div>
+					<h3><?php esc_html_e('Ready to upgrade your product galleries?', 'pixreel-product-video-gallery'); ?></h3>
+					<p><?php esc_html_e('Get Pixreel Pro and give every product and variation the gallery it deserves.', 'pixreel-product-video-gallery'); ?></p>
+				</div>
+				<div class="pixreel-pro-footer-actions">
+					<a class="pixreel-pro-cta" href="<?php echo esc_url(PVG_Helpers::PIXREEL_PRO_URL); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e('Get Pixreel Pro', 'pixreel-product-video-gallery'); ?><span class="dashicons dashicons-external" aria-hidden="true"></span></a>
+					<a class="pixreel-pro-doc-link" href="<?php echo esc_url(PVG_Helpers::PIXREEL_PRO_DOCS_URL); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e('View Pro Documentation', 'pixreel-product-video-gallery'); ?></a>
+				</div>
+			</div>
+		</section>
+	<?php
 	}
 }

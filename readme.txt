@@ -5,7 +5,7 @@ Requires at least: 5.8
 Tested up to: 7.0
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.0.3
+Stable tag: 1.0.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -37,7 +37,23 @@ The plugin includes a responsive lightbox with navigation controls, a redesigned
 * Translation-ready with a POT template included.
 * Compatible with WooCommerce HPOS (High-Performance Order Storage).
 * No paid dependencies or third-party services required.
-* More features will be available in Pixreel Pro.
+* Optional upgrade: [Pixreel Pro](https://gyandatabit.com/products/pixreel-product-video-gallery) adds advanced features (see below).
+
+**Upgrade to Pixreel Pro**
+
+The free plugin is fully functional on its own. If you need more control, [Pixreel Product Video Gallery Pro](https://gyandatabit.com/products/pixreel-product-video-gallery) adds:
+
+* **Variation-specific galleries:** assign different images and videos to individual WooCommerce product variations, including variation featured image placement.
+* **Automatic gallery switching:** the gallery updates when a customer selects a variation and returns to the parent gallery when the variation is reset. Supported WooCommerce core variation galleries are used as a fallback.
+* **Advanced video controls:** autoplay, mute, loop, and native MP4 controls.
+* **Custom play button appearance.**
+* **Better gallery experience:** thumbnail navigation, pagination dots, lightbox, and keyboard navigation.
+* **Gallery appearance settings:** gallery colors, gallery height, thumbnail size, thumbnail spacing, and corner radius.
+* **Automatic WooCommerce gallery replacement:** supported for classic WooCommerce gallery hooks and WooCommerce product gallery blocks.
+* **YouTube and MP4 videos:** add YouTube videos and self-hosted MP4 videos from the Media Library.
+* **Manual placement:** keep using the `[pixreel_product_gallery]` shortcode and disable automatic replacement if you prefer.
+
+[Explore Pixreel Pro](https://gyandatabit.com/products/pixreel-product-video-gallery) | [View Pro Documentation](https://gyandatabit.com/products/pixreel-product-video-gallery)
 
 **Variable Product Support**
 
@@ -105,6 +121,22 @@ Yes. When a customer selects a variation, the variation image is displayed in th
 
 Yes. Resetting the variation restores the original image or removes the temporary variation slide.
 
+= What is Pixreel Pro? =
+
+Pixreel Pro is the paid version of this plugin. It adds variation-specific image and video galleries, advanced video controls, gallery appearance settings, and automatic replacement of supported WooCommerce galleries. [Learn more](https://gyandatabit.com/products/pixreel-product-video-gallery).
+
+= Can I use different images and videos for each variation? =
+
+The free version shows the selected variation image in the Pixreel gallery. Assigning separate images and videos to individual variations is a Pixreel Pro feature.
+
+= Can Pixreel automatically replace my WooCommerce product gallery? =
+
+Automatic replacement for supported classic WooCommerce gallery hooks and product gallery blocks is available in Pixreel Pro. In the free version, place the gallery with the `[pixreel_product_gallery]` shortcode.
+
+= Can I set autoplay, mute, or loop for videos? =
+
+Autoplay, mute, loop, native MP4 controls, and a custom play button appearance are available in Pixreel Pro.
+
 = Does the plugin require a paid plugin? =
 
 No. Pixreel is free and does not require any paid add-ons or third-party services.
@@ -131,6 +163,13 @@ The plugin is designed to load its frontend scripts and styles only where needed
 
 == Changelog ==
 
+= 1.0.4 =
+* Added a Pixreel Pro banner and a new "Pixreel Pro" tab to the settings page.
+* Added a compact Pixreel Pro notice in the Product Videos metabox.
+* Updated the plugin description and FAQ with Pixreel Pro information.
+* Generated a complete translation template (POT) for all plugin strings.
+* No changes to existing settings, stored data, shortcode, or frontend gallery behavior.
+
 = 1.0.3 =
 * Mentioning the WordPress.org readme and contributor metadata corrections. 
 
@@ -156,6 +195,9 @@ The plugin is designed to load its frontend scripts and styles only where needed
 * Translation-ready.
 
 == Upgrade Notice ==
+
+= 1.0.4 =
+Adds Pixreel Pro information to the settings page and product editor. No changes to existing settings, shortcode, or frontend gallery behavior.
 
 = 1.0.2 =
 Adds a new admin UI and WooCommerce variation image support in the gallery. The video gallery must be displayed using the `[pixreel_product_gallery]` shortcode.

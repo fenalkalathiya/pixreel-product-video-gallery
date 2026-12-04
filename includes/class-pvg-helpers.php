@@ -24,6 +24,20 @@ class PVG_Helpers
 	const PIXREEL_META_KEY = '_pixreel_product_videos';
 
 	/**
+	 * Pixreel Pro purchase URL (used by promotional links only).
+	 *
+	 * @var string
+	 */
+	const PIXREEL_PRO_URL = 'https://gyandatabit.com/products/pixreel-product-video-gallery';
+
+	/**
+	 * Pixreel Pro public documentation URL (used by promotional links only).
+	 *
+	 * @var string
+	 */
+	const PIXREEL_PRO_DOCS_URL = 'https://gyandatabit.com/products/pixreel-product-video-gallery';
+
+	/**
 	 * Get all sanitized videos saved for a product.
 	 *
 	 * @param int $product_id Product ID.

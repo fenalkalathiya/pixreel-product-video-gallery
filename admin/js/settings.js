@@ -21,6 +21,7 @@
 				var active = $panel.data( 'panel' ) === target;
 				$panel.toggleClass( 'is-active', active ).prop( 'hidden', ! active );
 			} );
+			$( '.pixreel-save-row' ).prop( 'hidden', 'pro' === target );
 		});
 
 		$( '#pixreel-copy-shortcode' ).on( 'click', function () {
